@@ -86,13 +86,13 @@ Oversampling: every training image that contains a bus, motorcycle or bicycle is
 
 ## Data notes
 
-- BDD100K test-label origin: see Section [X] of the paper.
+- BDD100K test-label origin: see Section [3.1] of the paper.
 - BDD100K label files: validation has 10,000 label files for 9,999 images (one label file without an image). 14 / 1 / 3 label files in train / val / test have no matching image.
 - nuScenes subset: 972 images with 7,693 projected boxes (person 2,283, car 4,522, bus 165, truck 320, motorcycle 312, bicycle 91).
 - 128 images have no projected object (see `results/empty_images_reasons.csv`); they stay in the evaluation as background images.
 
 ## Link
 
-Repository: [GitHub URL]
+Repository: [(https://github.com/annaprint28/cross-dataset-generalization-yolo-bdd100k-nuscenes)]
 
 Dataset licences apply to BDD100K and nuScenes.
